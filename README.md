@@ -1,16 +1,21 @@
-## Hi there 👋
+# Khaled Alhamran
 
-<!--
-**khaled-alhamran/khaled-alhamran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate (King Khalid University, 2025) based in Riyadh, Saudi Arabia.
+Early-career developer interested in web development, digital solutions, and AI.
 
-Here are some ideas to get you started:
+## Skills
+- Front-End: HTML, CSS, JavaScript, React.js, Bootstrap
+- Back-End: PHP, Laravel, MySQL, Python, WordPress
+- Also: C++, OOP, REST APIs, AI fundamentals, cybersecurity fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Project
+**Comprehensive Web Portal for Enhancing New Student Integration and Campus Engagement**
+A full-stack web portal for new King Khalid University students, built with PHP, MySQL, and Bootstrap, with a focus on UI/UX.
+
+## Experience Highlights
+- Technical Solutions Engineer at DataServe (since June 2026)
+- Web Development Trainee (volunteer training), Asir Municipality (Jan–Mar 2026)
+- IT & Technical Support cooperative training, Almarai (2 months)
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/khaled-al-hamran-23b10428a/
